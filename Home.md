@@ -1,0 +1,1 @@
+Jabit strives to be an easy to use Bitmessage library for Java developers to quickly implement their own Bitmessage clients.
